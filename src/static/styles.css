@@ -142,3 +142,22 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+
+/* Participants section on activity cards */
+.participants-list {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0 0;
+}
+
+.participants-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+}
+
+.participants-list button {
+  margin-left: 8px;
+}

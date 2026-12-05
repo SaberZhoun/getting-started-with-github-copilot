@@ -33,6 +33,7 @@ document.addEventListener("DOMContentLoaded", () => {
         activityCard.appendChild(participantsHeading);
 
         const participantsList = document.createElement("ul");
+        participantsList.className = "participants-list";
         participantsList.style.listStyle = "none";
         details.participants.forEach((email) => {
           const participantItem = document.createElement("li");
